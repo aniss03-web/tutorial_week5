@@ -1,0 +1,32 @@
+body {
+   background-color: 56A2A3;
+}
+
+div {
+    background-color: #F5F5DC,;
+padding: 30px; 
+border-radius: 200px;
+ border : 30px solid #e096a5; 
+text-align: center; 
+font-family: Arial, Helvetica, sans-serif;
+font-size : 15px;
+]
+
+h1 {
+   color: #F5F5DC;
+    margin-top: 0;
+}
+
+img {
+   width : 300px;
+  height : 250px;
+ margin-bottom: 20px; 
+border-radius: 10px; 
+object-fit: cover;
+}
+ 
+.p {
+color: #555; 
+line-height: 1.6;
+ margin-bottom: 0;
+}
